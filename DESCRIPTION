@@ -13,3 +13,5 @@ Imports:
     stats
 Config/roxygen2/version: 8.1.2
 biocViews:
+URL: https://github.com/TovinGH/TILLINGfunction
+BugReports: https://github.com/TovinGH/TILLINGfunction/issues
